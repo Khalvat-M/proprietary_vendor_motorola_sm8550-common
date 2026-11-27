@@ -247,6 +247,10 @@ PRODUCT_PACKAGES += \
     deviceInfoServiceModuleNr \
     eglSubDriverAndroid \
     libEGL_adreno \
+    libFace3DTA \
+    libFace3D_hlos \
+    libQ6MSFR_manager_stub \
+    libface3d_dev \
     libGLESv1_CM_adreno \
     libGLESv2_adreno \
     libVkLayer_ADRENO_qprofiler \
