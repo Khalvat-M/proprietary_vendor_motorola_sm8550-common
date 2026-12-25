@@ -19170,6 +19170,7 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libdiag_system",
                 "libgui",
+                "libsurface_compat",
                 "libandroid",
                 "libnativewindow",
                 "libmediandk",
